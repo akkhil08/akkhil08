@@ -10,17 +10,17 @@
 
 ## 🚀 Featured Projects
 ### 🔬 Research
-**⚡ [FinTech Research Project: Holt-Winters Forecasting Accelerator](https://github.com/akkhil08/FinTechResearchProject)
+⚡ [FinTech Research Project: Holt-Winters Forecasting Accelerator](https://github.com/akkhil08/FinTechResearchProject)
 A genetic-algorithm-optimised Holt-Winters forecasting accelerator, taken from a **C++ software pipeline** all the way to **verified VHDL hardware** running on a **Xilinx Zynq-7000 (ZedBoard) at 100 MHz**.
 
 `C++` `VHDL` `FPGA` `Zynq-7000` `HW/SW Co-Design`
 ### 📚 Coursework (Ubiquitous Systems Lab)
-** 💧 [Smart Fluid Dispenser using ESP32](https://github.com/akkhil08/Smart_Fluid_Despensor_using_ESP32)
+💧 [Smart Fluid Dispenser using ESP32](https://github.com/akkhil08/Smart_Fluid_Despensor_using_ESP32)
 An embedded fluid-dispensing system built around the ESP32 microcontroller.
 
 `C/C++` `ESP32` `Embedded`
 ### 📚 Coursework (Computer Architectures 2)
-**🖥️ Computer Architecture Labs *(private, coursework)*
+🖥️ Computer Architecture Labs *(private, coursework)*
 Lab work in C for the Computer Architecture course at the University of Siegen.
 
 `C` `Computer Architecture`
