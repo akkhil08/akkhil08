@@ -2,7 +2,7 @@
 
 **Embedded Systems · FPGA · Hardware-Software Co-Design**
 
-- 🎓 M.Sc. Electronic Design Technology @ University of Siegen, Germany
+- 🎓 Pursuing M.Sc. Electronic Design Technology @ University of Siegen, Germany
 - 💼 Ex-Digital Specialist Engineer @ Infosys: 1+ year of production backend experience
 - 🔬 Interests: embedded software, runtime systems, scheduling, code generation, hardware-software co-design
 
