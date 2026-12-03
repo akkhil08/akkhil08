@@ -53,5 +53,5 @@ Lab work in C for the Computer Architecture course at the University of Siegen.
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:akkhileshraghuram@gmail.com)
 
 ---
-
+## Quote that motivates me:
 > *"It's not about the ideas, it's about making ideas happen."* · Scott Belsky
