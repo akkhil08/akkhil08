@@ -4,7 +4,7 @@
 
 - 🎓 Pursuing M.Sc. Electronic Design Technology @ University of Siegen, Germany
 - 💼 Ex-Digital Specialist Engineer @ Infosys: 1+ year of production backend experience
-- 🔬 Interests: embedded software, runtime systems, scheduling, code generation, hardware-software co-design
+- 🔬 Interests: embedded software, runtime systems, scheduling, hardware-software co-design
 
 🔍 **Open to:** Full-Time roles in Embedded systems either on Firmware or FPGAs
 
